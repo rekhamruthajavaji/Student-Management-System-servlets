@@ -1,22 +1,31 @@
 <!DOCTYPE html>
 <html>
+
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Delete Student</title>
+<link rel="stylesheet" href="css/c.css">
 </head>
+
 <body>
 
-<h2>Delete Student</h2>
+<div class="container">
 
-<form action="DeleteStudentServlet" method="post">
+    <h2>Delete Student</h2>
 
-Enter Student ID:
-<input type="text" name="id">
+    <form action="DeleteStudentServlet" method="post" class="form">
 
-<br><br>
+        <label>Enter Student ID</label>
+        <input type="text" name="id">
 
-<input type="submit" value="Delete">
+        <input type="submit" value="Delete" class="submit-btn">
 
-</form>
+    </form>
+
+    <a href="index.html" class="back-link">← Back to Dashboard</a>
+
+</div>
 
 </body>
 </html>

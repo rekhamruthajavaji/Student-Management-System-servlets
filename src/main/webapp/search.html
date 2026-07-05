@@ -1,22 +1,31 @@
 <!DOCTYPE html>
 <html>
+
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Search Student</title>
+<link rel="stylesheet" href="css/cc.css">
 </head>
+
 <body>
 
-<h2>Search Student</h2>
+<div class="container">
 
-<form action="SearchStudentServlet" method="post">
+    <h2>Search Student</h2>
 
-Enter Student ID:
-<input type="text" name="id">
+    <form action="SearchStudentServlet" method="post" class="form">
 
-<br><br>
+        <label>Enter Student ID</label>
+        <input type="text" name="id">
 
-<input type="submit" value="Search">
+        <input type="submit" value="Search" class="submit-btn submit-btn-pink">
 
-</form>
+    </form>
+
+    <a href="index.html" class="back-link">← Back to Dashboard</a>
+
+</div>
 
 </body>
 </html>

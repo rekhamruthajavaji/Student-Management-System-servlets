@@ -3,33 +3,41 @@
 
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Update Student</title>
+<link rel="stylesheet" href="css/cc.css">
 </head>
 
 <body>
 
-<h2>Update Student</h2>
+<div class="container">
 
-<form action="UpdateStudentServlet" method="post">
+    <h2>Update Student</h2>
 
-Student ID:
-<input type="number" name="id"><br><br>
+    <form action="UpdateStudentServlet" method="post" class="form">
 
-Name:
-<input type="text" name="name"><br><br>
+        <label>Student ID</label>
+        <input type="number" name="id">
 
-Email:
-<input type="email" name="email"><br><br>
+        <label>Name</label>
+        <input type="text" name="name">
 
-Course:
-<input type="text" name="course"><br><br>
+        <label>Email</label>
+        <input type="email" name="email">
 
-Marks:
-<input type="number" name="marks"><br><br>
+        <label>Course</label>
+        <input type="text" name="course">
 
-<input type="submit" value="Update Student">
+        <label>Marks</label>
+        <input type="number" name="marks">
 
-</form>
+        <input type="submit" value="Update Student" class="submit-btn submit-btn-orange">
+
+    </form>
+
+    <a href="index.html" class="back-link">← Back to Dashboard</a>
+
+</div>
 
 </body>
 </html>
